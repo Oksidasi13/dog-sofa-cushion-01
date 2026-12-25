@@ -1,0 +1,4 @@
+# Generated copies of the artwork and local clutter are not source.
+output/
+node_modules/
+.DS_Store
